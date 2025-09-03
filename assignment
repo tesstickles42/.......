@@ -1,0 +1,32 @@
+Algorithm SentenceAnalysis
+
+Variables:
+    length, words, vowels : integer
+    ch : character
+    sentence : string
+
+Begin
+    length ← 0
+    words ← 1
+    vowels ← 0
+
+    Read sentence 
+
+    For each character ch in sentence do
+        length ← length + 1
+
+        If ch = ' ' then
+            words ← words + 1
+        EndIf
+
+        If ch ∈ {a, e, i, o, u, A, E, I, O, U} then
+            vowels ← vowels + 1
+        EndIf
+    EndFor
+
+    Write "Length of the sentence = ", length
+    Write "Number of words = ", words
+    Write "Number of vowels = ", vowels
+
+End
+ v  
